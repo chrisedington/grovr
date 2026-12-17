@@ -86,6 +86,7 @@ Download the latest `.dmg` from [Releases](https://github.com/j1king/grovr/relea
 # Clone and install
 git clone https://github.com/j1king/grovr.git
 cd grovr
+# Use Node 26.15.1 as pinned in .node-version
 pnpm install
 
 # Run dev server
